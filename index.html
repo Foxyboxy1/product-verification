@@ -208,7 +208,7 @@
         {
             "id": "CW128-3061",
             "name": "Carpet Washer",
-            "image": "product image/CW128-3061.jpg"
+            "image": "product image/CW128-3061.jpg?v=2"
         },
         {
             "id": "EM118-2695",
@@ -227,7 +227,7 @@
     const productId = (params.get('id') || '').trim().toUpperCase();
 
     // 2. Load products (fetch with fallback)
-    fetch('products.json')
+    fetch('products.json', { cache: 'no-cache' })
         .then(r => {
             if (!r.ok) throw new Error('Fetch failed');
             return r.json();

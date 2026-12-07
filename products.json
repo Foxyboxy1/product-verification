@@ -38,5 +38,10 @@
     "id": "SM050-3286",
     "name": "Toaster",
     "image": "product image/SM050-3286.jpg"
+  },
+  {
+    "id": "SC050-3948",
+    "name": "Steam Cleaner",
+    "image": "product image/SC050-3948.jpg"
   }
 ]
